@@ -1,0 +1,28 @@
+{
+  "name": "proxy-hardhat",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
+    "@nomicfoundation/hardhat-ethers": "3.0.6",
+    "@openzeppelin/hardhat-upgrades": "2.3.0",
+    "chai": "^6.2.2",
+    "hardhat": "2.22.3",
+    "mocha": "^11.7.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5",
+    "@openzeppelin/contracts-upgradeable": "5",
+    "ethers": "6.10.0"
+  },
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:transparent": "hardhat run scripts/deploy-transparent.js",
+    "upgrade:transparent": "hardhat run scripts/upgrade-transparent.js",
+    "deploy:uups": "hardhat run scripts/deploy-uups.js",
+    "upgrade:uups": "hardhat run scripts/upgrade-uups.js"
+  }
+}
